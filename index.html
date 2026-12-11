@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Finn Emmerich – Photojournalist</title>
+  <meta name="description" content="Finn Emmerich is a photojournalist based in Hannover and Gießen, Germany.">
+  <meta name="author" content="Finn Emmerich">
+  <meta property="og:title" content="Finn Emmerich – Photojournalist">
+  <meta property="og:description" content="Finn Emmerich is a photojournalist based in Hannover and Gießen, Germany.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/instrument-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- gewählten Modus (hell/dunkel) sofort anwenden, damit nichts aufblitzt -->
+  <script>try{if(localStorage.getItem("theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="brand">
+    <a class="brand-name" href="index.html">Finn Emmerich</a>
+    <div class="brand-sub">photojournalist based in Hannover / Gießen</div>
+  </div>
+
+  <time class="today" data-today></time>
+
+  <div class="header-right">
+    <nav class="nav" aria-label="Main">
+      <a href="projects.html">projects</a>
+      <a href="portraits.html">portraits</a>
+      <a href="journal.html">journal</a>
+      <a href="about.html">about</a>
+    </nav>
+    <div class="tools">
+      <a class="tool" href="https://www.instagram.com/_finn.emmerich_/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 8.6c0-.9.7-1.6 1.6-1.6h2.6l1.5-2.1h5.6l1.5 2.1h2.6c.9 0 1.6.7 1.6 1.6v9c0 .9-.7 1.6-1.6 1.6H5.1c-.9 0-1.6-.7-1.6-1.6z"/><circle cx="12" cy="12.9" r="3.4"/></svg>
+      </a>
+      <a class="tool" href="mailto:finn-emmerich@riseup.net" aria-label="Email" title="finn-emmerich@riseup.net">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="5.6" width="17.6" height="12.8" rx="1.4"/><path d="m3.8 6.6 8.2 6.3 8.2-6.3"/></svg>
+      </a>
+      <button class="tool theme-toggle" type="button" aria-label="Switch to dark mode">
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.6 14.6A7.9 7.9 0 0 1 9.4 4.4a7.9 7.9 0 1 0 10.2 10.2z"/></svg>
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.9"/><path d="M12 2.6v2.3M12 19.1v2.3M2.6 12h2.3M19.1 12h2.3M5.4 5.4 7 7M17 17l1.6 1.6M5.4 18.6 7 17M17 7l1.6-1.6"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <h1 class="visually-hidden">Finn Emmerich – Photojournalist</h1>
+  <!-- Startseite: Bilder stehen rechts (Spalten 5 bis 12), links bleibt Weißraum -->
+  <section class="flow home" aria-label="Selected work">
+  <!--
+    Bild hinzufügen: einen Bild-Block kopieren und anpassen.
+    --at = Startspalte (1 bis 12), --w = Breite in Spalten, --mt = Abstand nach oben (optional, z. B. 8vw)
+    Bilder, deren Spalten sich nicht überschneiden, stehen nebeneinander in einer Reihe.
+  -->
+  <a class="ph" href="project-eastbound.html" style="--at:5; --w:8">
+    <img src="images/pekara-at-dusk.jpg" width="2000" height="1333" alt="A lit bakery at dusk under a crescent moon" decoding="async">
+    <span class="cap"><span class="cap-title">Pekara at dusk</span><span class="cap-meta">Eastbound</span></span>
+  </a>
+  <a class="ph tall" href="project-toka.html" style="--at:5; --w:3">
+    <img src="images/toka-08.jpg" width="792" height="1189" alt="Toka in a chair, photographed from below" decoding="async">
+    <span class="cap"><span class="cap-title">The chair</span><span class="cap-meta">Toka</span></span>
+  </a>
+  <a class="ph" href="project-toka.html" style="--at:9; --w:4; --mt:12vw">
+    <img src="images/toka-11.jpg" width="1783" height="1188" alt="Toka sitting on a stool next to an easel and his paints" loading="lazy" decoding="async">
+    <span class="cap"><span class="cap-title">Between paintings</span><span class="cap-meta">Toka</span></span>
+  </a>
+  <a class="ph" href="project-eastbound.html" style="--at:6; --w:7">
+    <img src="images/fuel-station-albania.jpg" width="2000" height="1333" alt="A small green fuel station lit at night, shelves of motor oil behind the windows" loading="lazy" decoding="async">
+    <span class="cap"><span class="cap-title">Fuel station, Albania</span><span class="cap-meta">Eastbound</span></span>
+  </a>
+  <a class="ph" href="project-toka.html" style="--at:5; --w:4">
+    <img src="images/toka-02.jpg" width="1783" height="1188" alt="Close portrait of Toka in front of a colourful canvas" loading="lazy" decoding="async">
+    <span class="cap"><span class="cap-title">Facing the camera</span><span class="cap-meta">Toka</span></span>
+  </a>
+  <a class="ph" href="project-eastbound.html" style="--at:10; --w:3; --mt:8vw">
+    <img src="images/midday-stop-hungary.jpg" width="2000" height="1333" alt="A cyclist stands next to a yellow village shop, two loaded bicycles lean against the wall" loading="lazy" decoding="async">
+    <span class="cap"><span class="cap-title">Midday stop, Hungary</span><span class="cap-meta">Eastbound</span></span>
+  </a>
+  <a class="ph" href="project-toka.html" style="--at:7; --w:6">
+    <img src="images/toka-04.jpg" width="1783" height="1188" alt="The studio wall with the painted words Siamo tutti artisti" loading="lazy" decoding="async">
+    <span class="cap"><span class="cap-title">Siamo tutti artisti</span><span class="cap-meta">Toka</span></span>
+  </a>
+  <a class="ph tall" href="project-eastbound.html" style="--at:5; --w:3">
+    <img src="images/pekara-at-dusk-vertical.jpg" width="1333" height="2000" alt="The same bakery in vertical format, its windows glowing at nightfall" loading="lazy" decoding="async">
+    <span class="cap"><span class="cap-title">Pekara, later</span><span class="cap-meta">Eastbound</span></span>
+  </a>
+  <a class="ph" href="project-toka.html" style="--at:9; --w:4; --mt:10vw">
+    <img src="images/toka-05.jpg" width="1783" height="1188" alt="Toka seen from above, crouching on the studio floor" loading="lazy" decoding="async">
+    <span class="cap"><span class="cap-title">From above</span><span class="cap-meta">Toka</span></span>
+  </a>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <span>&copy; <span data-year>2026</span> Finn Emmerich</span>
+  <a href="imprint.html">imprint</a>
+</footer>
+
+<script src="js/site.js"></script>
+</body>
+</html>
