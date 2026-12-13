@@ -8,12 +8,9 @@
   <meta name="author" content="Finn Emmerich">
   <meta property="og:title" content="Eastbound – Finn Emmerich">
   <meta property="og:description" content="Eastbound – a photographic project by Finn Emmerich.">
-  <meta property="og:type" content="website">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="fonts/instrument-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
-  <!-- gewählten Modus (hell/dunkel) sofort anwenden, damit nichts aufblitzt -->
-  <script>try{if(localStorage.getItem("theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+  <script>document.documentElement.classList.add("js");try{if(localStorage.getItem("theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
 </head>
 <body>
 
@@ -33,12 +30,8 @@
       <a href="about.html">about</a>
     </nav>
     <div class="tools">
-      <a class="tool" href="https://www.instagram.com/_finn.emmerich_/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 8.6c0-.9.7-1.6 1.6-1.6h2.6l1.5-2.1h5.6l1.5 2.1h2.6c.9 0 1.6.7 1.6 1.6v9c0 .9-.7 1.6-1.6 1.6H5.1c-.9 0-1.6-.7-1.6-1.6z"/><circle cx="12" cy="12.9" r="3.4"/></svg>
-      </a>
-      <a class="tool" href="mailto:finn-emmerich@riseup.net" aria-label="Email" title="finn-emmerich@riseup.net">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="5.6" width="17.6" height="12.8" rx="1.4"/><path d="m3.8 6.6 8.2 6.3 8.2-6.3"/></svg>
-      </a>
+      <a class="tool" href="mailto:finn-emmerich@riseup.net" aria-label="Email finn-emmerich@riseup.net" title="finn-emmerich@riseup.net"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="5.6" width="17.6" height="12.8" rx="1.4"/><path d="m3.8 6.6 8.2 6.3 8.2-6.3"/></svg></a>
+      <a class="tool" href="https://www.instagram.com/_finn.emmerich_/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><img class="ig-icon" src="images/icons/instagram.svg" alt="" width="17" height="17"></a>
       <button class="tool theme-toggle" type="button" aria-label="Switch to dark mode">
         <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.6 14.6A7.9 7.9 0 0 1 9.4 4.4a7.9 7.9 0 1 0 10.2 10.2z"/></svg>
         <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.9"/><path d="M12 2.6v2.3M12 19.1v2.3M2.6 12h2.3M19.1 12h2.3M5.4 5.4 7 7M17 17l1.6 1.6M5.4 18.6 7 17M17 7l1.6-1.6"/></svg>
@@ -49,42 +42,61 @@
 
 <main class="project">
   <div class="project-info">
+    <a class="back-top" href="projects.html">&larr; all projects</a>
     <h1>Eastbound</h1>
-    <p class="meta mono muted">travel notes · 4 photographs · xy</p>
+    <p class="meta mono muted">Hungary · 2024</p>  <!-- Ort · Jahr -->
     <div class="text">
-      <p>Notes from a journey by bicycle.</p>
-      <p>xy – where the route went, how long you were on the road and what you were looking for along the way.</p>
+      <p>xy – a few sentences about the project: who and what it shows, where and when it was made, and why it matters.</p>
     </div>
     <div class="project-nav mono">
-      <a href="project-toka.html">next: Toka &rarr;</a>
-      <a href="projects.html">&larr; all projects</a>
+      <a href="project-siamo-tutti-artisti.html">next: Siamo tutti artisti &rarr;</a>
+      <a href="project-after-hours.html">&larr; previous: After Hours</a>
     </div>
   </div>
 
   <div class="sequence" data-lightbox>
     <!-- Bildfolge: --at = Startspalte (1 bis 8), --w = Breite (1 bis 8) -->
     <figure class="ph" style="--at:1; --w:8">
-      <img src="images/pekara-at-dusk.jpg" width="2000" height="1333" alt="A lit bakery at dusk under a crescent moon" decoding="async">
-      <figcaption class="cap"><span class="cap-title">01</span><span class="cap-meta">Pekara at dusk</span></figcaption>
-    </figure>
-    <figure class="ph" style="--at:2; --w:6">
       <img src="images/midday-stop-hungary.jpg" width="2000" height="1333" alt="A cyclist stands next to a yellow village shop, two loaded bicycles lean against the wall" decoding="async">
-      <figcaption class="cap"><span class="cap-title">02</span><span class="cap-meta">Midday stop, Hungary</span></figcaption>
+      <figcaption class="cap"><span class="cap-n">01</span><span class="cap-title">Eastbound</span></figcaption>
+    </figure>
+    <figure class="ph" style="--at:1; --w:5">
+      <img src="images/toka-04.jpg" width="1783" height="1188" alt="A studio wall with the painted words Siamo tutti artisti" decoding="async">
+      <figcaption class="cap"><span class="cap-n">02</span><span class="cap-title">Siamo tutti artisti</span></figcaption>
+    </figure>
+    <figure class="ph" style="--at:6; --w:3">
+      <img src="images/toka-02.jpg" width="1783" height="1188" alt="Close portrait of a painter in front of a colourful canvas" loading="lazy" decoding="async">
+      <figcaption class="cap"><span class="cap-n">03</span><span class="cap-title">Toka</span></figcaption>
+    </figure>
+    <figure class="ph" style="--at:2; --w:7">
+      <img src="images/toka-03.jpg" width="1783" height="1188" alt="A painting studio at night, lit by a single lamp" loading="lazy" decoding="async">
+      <figcaption class="cap"><span class="cap-n">04</span><span class="cap-title">The Studio at Night</span></figcaption>
     </figure>
     <figure class="ph" style="--at:1; --w:8">
-      <img src="images/fuel-station-albania.jpg" width="2000" height="1333" alt="A small green fuel station lit at night, shelves of motor oil behind the windows" loading="lazy" decoding="async">
-      <figcaption class="cap"><span class="cap-title">03</span><span class="cap-meta">Fuel station, Albania</span></figcaption>
+      <img src="images/toka-05.jpg" width="1783" height="1188" alt="A man seen from above, crouching on a studio floor" loading="lazy" decoding="async">
+      <figcaption class="cap"><span class="cap-n">05</span><span class="cap-title">From Above</span></figcaption>
     </figure>
-    <figure class="ph tall" style="--at:3; --w:4">
-      <img src="images/pekara-at-dusk-vertical.jpg" width="1333" height="2000" alt="The same bakery in vertical format, its windows glowing at nightfall" loading="lazy" decoding="async">
-      <figcaption class="cap"><span class="cap-title">04</span><span class="cap-meta">Pekara, later</span></figcaption>
-    </figure>
+
+    <nav class="next" aria-label="More projects">
+      <p class="lic">Licensing &amp; assignments: <a href="mailto:finn-emmerich@riseup.net">finn-emmerich@riseup.net</a></p>
+      <span class="lbl">next project</span>
+      <a class="cover" href="project-siamo-tutti-artisti.html">
+        <img src="images/toka-04.jpg" width="1783" height="1188" alt="A studio wall with the painted words Siamo tutti artisti" loading="lazy" decoding="async">
+        <span class="t">Siamo tutti artisti &rarr;</span>
+      </a>
+      <a class="back" href="project-after-hours.html">&larr; previous: After Hours</a>
+      <a class="back" href="projects.html">&larr; all projects</a>
+    </nav>
   </div>
 </main>
 
 <footer class="site-footer">
   <span>&copy; <span data-year>2026</span> Finn Emmerich</span>
-  <a href="imprint.html">imprint</a>
+  <span class="f-links">
+    <a href="mailto:finn-emmerich@riseup.net">finn-emmerich@riseup.net</a>
+    <a href="https://www.instagram.com/_finn.emmerich_/" target="_blank" rel="noopener">instagram</a>
+    <a href="imprint.html">imprint</a>
+  </span>
 </footer>
 
 <script src="js/site.js"></script>

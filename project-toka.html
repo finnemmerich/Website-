@@ -8,12 +8,9 @@
   <meta name="author" content="Finn Emmerich">
   <meta property="og:title" content="Toka – Finn Emmerich">
   <meta property="og:description" content="Toka – a photographic project by Finn Emmerich.">
-  <meta property="og:type" content="website">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="fonts/instrument-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
-  <!-- gewählten Modus (hell/dunkel) sofort anwenden, damit nichts aufblitzt -->
-  <script>try{if(localStorage.getItem("theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+  <script>document.documentElement.classList.add("js");try{if(localStorage.getItem("theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
 </head>
 <body>
 
@@ -33,12 +30,8 @@
       <a href="about.html">about</a>
     </nav>
     <div class="tools">
-      <a class="tool" href="https://www.instagram.com/_finn.emmerich_/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 8.6c0-.9.7-1.6 1.6-1.6h2.6l1.5-2.1h5.6l1.5 2.1h2.6c.9 0 1.6.7 1.6 1.6v9c0 .9-.7 1.6-1.6 1.6H5.1c-.9 0-1.6-.7-1.6-1.6z"/><circle cx="12" cy="12.9" r="3.4"/></svg>
-      </a>
-      <a class="tool" href="mailto:finn-emmerich@riseup.net" aria-label="Email" title="finn-emmerich@riseup.net">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="5.6" width="17.6" height="12.8" rx="1.4"/><path d="m3.8 6.6 8.2 6.3 8.2-6.3"/></svg>
-      </a>
+      <a class="tool" href="mailto:finn-emmerich@riseup.net" aria-label="Email finn-emmerich@riseup.net" title="finn-emmerich@riseup.net"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="5.6" width="17.6" height="12.8" rx="1.4"/><path d="m3.8 6.6 8.2 6.3 8.2-6.3"/></svg></a>
+      <a class="tool" href="https://www.instagram.com/_finn.emmerich_/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><img class="ig-icon" src="images/icons/instagram.svg" alt="" width="17" height="17"></a>
       <button class="tool theme-toggle" type="button" aria-label="Switch to dark mode">
         <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.6 14.6A7.9 7.9 0 0 1 9.4 4.4a7.9 7.9 0 1 0 10.2 10.2z"/></svg>
         <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.9"/><path d="M12 2.6v2.3M12 19.1v2.3M2.6 12h2.3M19.1 12h2.3M5.4 5.4 7 7M17 17l1.6 1.6M5.4 18.6 7 17M17 7l1.6-1.6"/></svg>
@@ -49,70 +42,61 @@
 
 <main class="project">
   <div class="project-info">
+    <a class="back-top" href="projects.html">&larr; all projects</a>
     <h1>Toka</h1>
-    <p class="meta mono muted">portrait series · 11 photographs · xy</p>
+    <p class="meta mono muted">Gießen · 2025</p>  <!-- Ort · Jahr -->
     <div class="text">
-      <p>Portraits of the painter Toka in his studio.</p>
-      <p>xy – a few sentences about the person, the place and how the series came about. What did you see, what was it like to spend time there, and what should the viewer take away?</p>
+      <p>xy – a few sentences about the project: who and what it shows, where and when it was made, and why it matters.</p>
     </div>
     <div class="project-nav mono">
-      <a href="project-eastbound.html">next: Eastbound &rarr;</a>
-      <a href="projects.html">&larr; all projects</a>
+      <a href="project-the-studio-at-night.html">next: The Studio at Night &rarr;</a>
+      <a href="project-siamo-tutti-artisti.html">&larr; previous: Siamo tutti artisti</a>
     </div>
   </div>
 
   <div class="sequence" data-lightbox>
     <!-- Bildfolge: --at = Startspalte (1 bis 8), --w = Breite (1 bis 8) -->
     <figure class="ph" style="--at:1; --w:8">
-      <img src="images/toka-04.jpg" width="1783" height="1188" alt="The studio wall with the painted words Siamo tutti artisti" decoding="async">
-      <figcaption class="cap"><span class="cap-title">01</span><span class="cap-meta">Siamo tutti artisti</span></figcaption>
+      <img src="images/toka-02.jpg" width="1783" height="1188" alt="Close portrait of a painter in front of a colourful canvas" decoding="async">
+      <figcaption class="cap"><span class="cap-n">01</span><span class="cap-title">Toka</span></figcaption>
     </figure>
     <figure class="ph" style="--at:1; --w:5">
-      <img src="images/toka-01.jpg" width="1783" height="1188" alt="The painter Toka speaking, in front of his paintings" decoding="async">
-      <figcaption class="cap"><span class="cap-title">02</span><span class="cap-meta">Talking</span></figcaption>
+      <img src="images/toka-03.jpg" width="1783" height="1188" alt="A painting studio at night, lit by a single lamp" decoding="async">
+      <figcaption class="cap"><span class="cap-n">02</span><span class="cap-title">The Studio at Night</span></figcaption>
     </figure>
-    <figure class="ph tall" style="--at:6; --w:3">
-      <img src="images/toka-08.jpg" width="792" height="1189" alt="Toka in a chair, photographed from below" loading="lazy" decoding="async">
-      <figcaption class="cap"><span class="cap-title">03</span><span class="cap-meta">The chair</span></figcaption>
+    <figure class="ph" style="--at:6; --w:3">
+      <img src="images/toka-05.jpg" width="1783" height="1188" alt="A man seen from above, crouching on a studio floor" loading="lazy" decoding="async">
+      <figcaption class="cap"><span class="cap-n">03</span><span class="cap-title">From Above</span></figcaption>
     </figure>
     <figure class="ph" style="--at:2; --w:7">
-      <img src="images/toka-03.jpg" width="1783" height="1188" alt="The painting studio at night, lit by a single lamp" loading="lazy" decoding="async">
-      <figcaption class="cap"><span class="cap-title">04</span><span class="cap-meta">The studio at night</span></figcaption>
+      <img src="images/toka-06.jpg" width="1783" height="1188" alt="A man leaning into the frame in front of a painted wall" loading="lazy" decoding="async">
+      <figcaption class="cap"><span class="cap-n">04</span><span class="cap-title">Close Distance</span></figcaption>
     </figure>
     <figure class="ph" style="--at:1; --w:8">
-      <img src="images/toka-11.jpg" width="1783" height="1188" alt="Toka sitting on a stool next to an easel and his paints" loading="lazy" decoding="async">
-      <figcaption class="cap"><span class="cap-title">05</span><span class="cap-meta">Between paintings</span></figcaption>
+      <img src="images/toka-07.jpg" width="1783" height="1188" alt="A man sitting in an office chair in the middle of a studio" loading="lazy" decoding="async">
+      <figcaption class="cap"><span class="cap-n">05</span><span class="cap-title">Afternoon</span></figcaption>
     </figure>
-    <figure class="ph" style="--at:3; --w:5">
-      <img src="images/toka-05.jpg" width="1783" height="1188" alt="Toka seen from above, crouching on the studio floor" loading="lazy" decoding="async">
-      <figcaption class="cap"><span class="cap-title">06</span><span class="cap-meta">From above</span></figcaption>
-    </figure>
-    <figure class="ph" style="--at:1; --w:4">
-      <img src="images/toka-02.jpg" width="1783" height="1188" alt="Close portrait of Toka in front of a colourful canvas" loading="lazy" decoding="async">
-      <figcaption class="cap"><span class="cap-title">07</span><span class="cap-meta">Facing the camera</span></figcaption>
-    </figure>
-    <figure class="ph" style="--at:5; --w:4">
-      <img src="images/toka-06.jpg" width="1783" height="1188" alt="Toka leaning into the frame in front of a painted wall" loading="lazy" decoding="async">
-      <figcaption class="cap"><span class="cap-title">08</span><span class="cap-meta">Close</span></figcaption>
-    </figure>
-    <figure class="ph" style="--at:1; --w:8">
-      <img src="images/toka-07.jpg" width="1783" height="1188" alt="Toka sitting in an office chair in the middle of the studio" loading="lazy" decoding="async">
-      <figcaption class="cap"><span class="cap-title">09</span><span class="cap-meta">Afternoon</span></figcaption>
-    </figure>
-    <figure class="ph" style="--at:2; --w:6">
-      <img src="images/toka-09.jpg" width="1783" height="1188" alt="Toka working at a canvas, seen from behind across the studio" loading="lazy" decoding="async">
-      <figcaption class="cap"><span class="cap-title">10</span><span class="cap-meta">At the canvas</span></figcaption>
-    </figure>
-    <figure class="ph" style="--at:1; --w:8">
-      <img src="images/toka-10.jpg" width="1783" height="1188" alt="Toka sitting on a wooden stool in front of the studio wall" loading="lazy" decoding="async">
-      <figcaption class="cap"><span class="cap-title">11</span><span class="cap-meta">On the stool</span></figcaption>
-    </figure>
+
+    <nav class="next" aria-label="More projects">
+      <p class="lic">Licensing &amp; assignments: <a href="mailto:finn-emmerich@riseup.net">finn-emmerich@riseup.net</a></p>
+      <span class="lbl">next project</span>
+      <a class="cover" href="project-the-studio-at-night.html">
+        <img src="images/toka-03.jpg" width="1783" height="1188" alt="A painting studio at night, lit by a single lamp" loading="lazy" decoding="async">
+        <span class="t">The Studio at Night &rarr;</span>
+      </a>
+      <a class="back" href="project-siamo-tutti-artisti.html">&larr; previous: Siamo tutti artisti</a>
+      <a class="back" href="projects.html">&larr; all projects</a>
+    </nav>
   </div>
 </main>
 
 <footer class="site-footer">
   <span>&copy; <span data-year>2026</span> Finn Emmerich</span>
-  <a href="imprint.html">imprint</a>
+  <span class="f-links">
+    <a href="mailto:finn-emmerich@riseup.net">finn-emmerich@riseup.net</a>
+    <a href="https://www.instagram.com/_finn.emmerich_/" target="_blank" rel="noopener">instagram</a>
+    <a href="imprint.html">imprint</a>
+  </span>
 </footer>
 
 <script src="js/site.js"></script>

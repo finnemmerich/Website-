@@ -8,12 +8,9 @@
   <meta name="author" content="Finn Emmerich">
   <meta property="og:title" content="Portraits – Finn Emmerich">
   <meta property="og:description" content="Portrait photography by Finn Emmerich.">
-  <meta property="og:type" content="website">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="fonts/instrument-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
-  <!-- gewählten Modus (hell/dunkel) sofort anwenden, damit nichts aufblitzt -->
-  <script>try{if(localStorage.getItem("theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+  <script>document.documentElement.classList.add("js");try{if(localStorage.getItem("theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
 </head>
 <body>
 
@@ -33,12 +30,8 @@
       <a href="about.html">about</a>
     </nav>
     <div class="tools">
-      <a class="tool" href="https://www.instagram.com/_finn.emmerich_/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 8.6c0-.9.7-1.6 1.6-1.6h2.6l1.5-2.1h5.6l1.5 2.1h2.6c.9 0 1.6.7 1.6 1.6v9c0 .9-.7 1.6-1.6 1.6H5.1c-.9 0-1.6-.7-1.6-1.6z"/><circle cx="12" cy="12.9" r="3.4"/></svg>
-      </a>
-      <a class="tool" href="mailto:finn-emmerich@riseup.net" aria-label="Email" title="finn-emmerich@riseup.net">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="5.6" width="17.6" height="12.8" rx="1.4"/><path d="m3.8 6.6 8.2 6.3 8.2-6.3"/></svg>
-      </a>
+      <a class="tool" href="mailto:finn-emmerich@riseup.net" aria-label="Email finn-emmerich@riseup.net" title="finn-emmerich@riseup.net"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="5.6" width="17.6" height="12.8" rx="1.4"/><path d="m3.8 6.6 8.2 6.3 8.2-6.3"/></svg></a>
+      <a class="tool" href="https://www.instagram.com/_finn.emmerich_/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><img class="ig-icon" src="images/icons/instagram.svg" alt="" width="17" height="17"></a>
       <button class="tool theme-toggle" type="button" aria-label="Switch to dark mode">
         <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.6 14.6A7.9 7.9 0 0 1 9.4 4.4a7.9 7.9 0 1 0 10.2 10.2z"/></svg>
         <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.9"/><path d="M12 2.6v2.3M12 19.1v2.3M2.6 12h2.3M19.1 12h2.3M5.4 5.4 7 7M17 17l1.6 1.6M5.4 18.6 7 17M17 7l1.6-1.6"/></svg>
@@ -49,46 +42,47 @@
 
 <main>
   <h1 class="visually-hidden">Portraits</h1>
+  <p class="count mono muted">Portraits for editorial clients and from long-term projects.</p>
   <section class="flow" aria-label="Portraits" data-lightbox>
   <!--
     Bild hinzufügen: einen Bild-Block kopieren und anpassen.
-    --at = Startspalte (1 bis 12), --w = Breite in Spalten, --mt = Abstand nach oben (optional, z. B. 8vw)
-    Bilder, deren Spalten sich nicht überschneiden, stehen nebeneinander in einer Reihe.
+    --at = Startspalte, --w = Breite in Spalten, --mt = Abstand nach oben (optional, z. B. 8vw)
   -->
   <figure class="ph" style="--at:1; --w:5">
-    <img src="images/toka-02.jpg" width="1783" height="1188" alt="Close portrait of Toka in front of a colourful canvas" decoding="async">
-    <figcaption class="cap"><span class="cap-title">Facing the camera</span><span class="cap-meta">Toka</span></figcaption>
+    <img src="images/toka-02.jpg" width="1783" height="1188" alt="Close portrait of a painter in front of a colourful canvas" decoding="async">
+    <figcaption class="cap"><span class="cap-title">Toka, painter</span><span class="cap-meta">xy, xy</span><a class="cap-link" href="project-toka.html">from: Toka &rarr;</a></figcaption>
   </figure>
   <figure class="ph tall" style="--at:7; --w:3; --mt:8vw">
-    <img src="images/toka-08.jpg" width="792" height="1189" alt="Toka in a chair, photographed from below" decoding="async">
-    <figcaption class="cap"><span class="cap-title">The chair</span><span class="cap-meta">Toka</span></figcaption>
+    <img src="images/toka-08.jpg" width="792" height="1189" alt="A man in a chair, photographed from below" decoding="async">
+    <figcaption class="cap"><span class="cap-title">Toka, painter</span><span class="cap-meta">xy, xy</span><a class="cap-link" href="project-the-chair.html">from: The Chair &rarr;</a></figcaption>
   </figure>
-  <figure class="ph" style="--at:3; --w:5">
-    <img src="images/midday-stop-hungary.jpg" width="2000" height="1333" alt="A cyclist stands next to a yellow village shop, two loaded bicycles lean against the wall" loading="lazy" decoding="async">
-    <figcaption class="cap"><span class="cap-title">Midday stop, Hungary</span><span class="cap-meta">Eastbound</span></figcaption>
-  </figure>
-  <figure class="ph" style="--at:9; --w:4; --mt:12vw">
-    <img src="images/toka-06.jpg" width="1783" height="1188" alt="Toka leaning into the frame in front of a painted wall" loading="lazy" decoding="async">
-    <figcaption class="cap"><span class="cap-title">Close</span><span class="cap-meta">Toka</span></figcaption>
-  </figure>
-  <figure class="ph" style="--at:1; --w:6">
-    <img src="images/toka-10.jpg" width="1783" height="1188" alt="Toka sitting on a wooden stool in front of the studio wall" loading="lazy" decoding="async">
-    <figcaption class="cap"><span class="cap-title">On the stool</span><span class="cap-meta">Toka</span></figcaption>
+  <figure class="ph" style="--at:3; --w:4">
+    <img src="images/toka-06.jpg" width="1783" height="1188" alt="A man leaning into the frame in front of a painted wall" loading="lazy" decoding="async">
+    <figcaption class="cap"><span class="cap-title">Toka, painter</span><span class="cap-meta">xy, xy</span><a class="cap-link" href="project-close-distance.html">from: Close Distance &rarr;</a></figcaption>
   </figure>
   <figure class="ph" style="--at:8; --w:5; --mt:6vw">
-    <img src="images/toka-01.jpg" width="1783" height="1188" alt="The painter Toka speaking, in front of his paintings" loading="lazy" decoding="async">
-    <figcaption class="cap"><span class="cap-title">Talking</span><span class="cap-meta">Toka</span></figcaption>
+    <img src="images/toka-10.jpg" width="1783" height="1188" alt="A man on a wooden stool in front of a studio wall" loading="lazy" decoding="async">
+    <figcaption class="cap"><span class="cap-title">Toka, painter</span><span class="cap-meta">xy, xy</span><a class="cap-link" href="project-on-the-stool.html">from: On the Stool &rarr;</a></figcaption>
   </figure>
-  <figure class="ph" style="--at:4; --w:6">
-    <img src="images/toka-07.jpg" width="1783" height="1188" alt="Toka sitting in an office chair in the middle of the studio" loading="lazy" decoding="async">
-    <figcaption class="cap"><span class="cap-title">Afternoon</span><span class="cap-meta">Toka</span></figcaption>
+  <figure class="ph" style="--at:1; --w:6">
+    <img src="images/toka-01.jpg" width="1783" height="1188" alt="A painter speaking in front of his paintings" loading="lazy" decoding="async">
+    <figcaption class="cap"><span class="cap-title">Toka, painter</span><span class="cap-meta">xy, xy</span><a class="cap-link" href="project-conversations.html">from: Conversations &rarr;</a></figcaption>
   </figure>
+  <figure class="ph" style="--at:8; --w:4; --mt:10vw">
+    <img src="images/toka-07.jpg" width="1783" height="1188" alt="A man sitting in an office chair in the middle of a studio" loading="lazy" decoding="async">
+    <figcaption class="cap"><span class="cap-title">Toka, painter</span><span class="cap-meta">xy, xy</span><a class="cap-link" href="project-afternoon.html">from: Afternoon &rarr;</a></figcaption>
+  </figure>
+    <p class="more"><a href="about.html">about &amp; contact &rarr;</a></p>
   </section>
 </main>
 
 <footer class="site-footer">
   <span>&copy; <span data-year>2026</span> Finn Emmerich</span>
-  <a href="imprint.html">imprint</a>
+  <span class="f-links">
+    <a href="mailto:finn-emmerich@riseup.net">finn-emmerich@riseup.net</a>
+    <a href="https://www.instagram.com/_finn.emmerich_/" target="_blank" rel="noopener">instagram</a>
+    <a href="imprint.html">imprint</a>
+  </span>
 </footer>
 
 <script src="js/site.js"></script>
